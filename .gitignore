@@ -1,0 +1,10 @@
+venv/
+data/
+models/
+outputs/
+__pycache__/
+*.pyc
+*.pth
+.vscode/
+*.zip
+PyCharm Community Edition 2025.2.1.1/
